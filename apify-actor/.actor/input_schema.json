@@ -1,0 +1,44 @@
+{
+  "title": "Voice Browser Actor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "task": {
+      "title": "Task Description",
+      "type": "string",
+      "description": "Natural language description of the task to perform",
+      "editor": "textarea",
+      "example": "Search for best laptops 2024 and extract top 5 results"
+    },
+    "startUrl": {
+      "title": "Start URL",
+      "type": "string",
+      "description": "URL to start browsing from",
+      "editor": "textfield",
+      "example": "https://www.google.com"
+    },
+    "worldModelUrl": {
+      "title": "World Model API URL",
+      "type": "string",
+      "description": "URL of the world model API endpoint (Google Colab ngrok URL)",
+      "editor": "textfield",
+      "example": "https://xxxx-xx-xxx-xxx-xx.ngrok-free.app"
+    },
+    "stackAIWebhook": {
+      "title": "Stack AI Webhook URL",
+      "type": "string",
+      "description": "Webhook URL for Stack AI integration",
+      "editor": "textfield",
+      "example": "https://api.stack-ai.com/webhook/xxx"
+    },
+    "maxDepth": {
+      "title": "Max Crawl Depth",
+      "type": "integer",
+      "description": "Maximum depth to crawl",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 10
+    }
+  },
+  "required": ["task", "startUrl", "worldModelUrl"]
+}

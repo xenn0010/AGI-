@@ -1,0 +1,17 @@
+{
+  "name": "voice-browser-actor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apify actor for voice-controlled web surfing with world model CAPTCHA solving",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "apify": "^3.1.0",
+    "crawlee": "^3.5.0",
+    "axios": "^1.6.0"
+  },
+  "author": "Voice Browser Team",
+  "license": "MIT"
+}

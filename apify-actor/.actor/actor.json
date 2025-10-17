@@ -1,0 +1,14 @@
+{
+  "actorSpecification": 1,
+  "name": "voice-browser-world-model",
+  "title": "Voice Browser with World Model",
+  "description": "AI agent that surfs the web, solves CAPTCHAs with vision models, and extracts structured data",
+  "version": "1.0.0",
+  "meta": {
+    "templateId": "puppeteer-crawler"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile",
+  "readme": "./README.md",
+  "categories": ["AUTOMATION", "AI", "SCRAPING"]
+}
